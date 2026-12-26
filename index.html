@@ -5,15 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rayane EL JOUNAID - Data Quality Manager</title>
   <meta name="description" content="Portfolio de Rayane EL JOUNAID - Data Quality Manager, Paris. Gouvernance des données, BI, automatisation." />
+  <link rel="canonical" href="https://rayane-ilo.github.io/cv/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- Aperçu lors du partage (LinkedIn, messageries) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Rayane EL JOUNAID - Data Quality Manager" />
+  <meta property="og:description" content="Portfolio de Rayane EL JOUNAID - Data Quality Manager, Paris. Gouvernance des données, BI, automatisation." />
+  <meta property="og:url" content="https://rayane-ilo.github.io/cv/" />
+  <meta property="og:image" content="https://rayane-ilo.github.io/cv/preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Avant le CSS : évite le flash de thème et ne masque .reveal que si le JS est actif -->
+  <script>
+    (function () {
+      var root = document.documentElement, theme;
+      root.classList.add('js');
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      root.setAttribute('data-theme', theme);
+    })();
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,300&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
   <div class="scroll-progress" id="scrollProgress"></div>
 
-  <nav>
+  <nav aria-label="Navigation principale">
     <span class="nav-logo">REJ_</span>
     <div class="nav-right">
       <ul class="nav-links" id="navLinks">
@@ -23,8 +53,8 @@
         <li><a href="#projets">Projets</a></li>
         <li><a href="#formation">Formation</a></li>
       </ul>
-      <button class="theme-toggle" id="themeToggle" aria-label="Changer le theme">&#9790;</button>
-      <button class="nav-hamburger" id="navHamburger" aria-label="Menu">&#9776;</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Changer le thème">&#9790;</button>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">&#9776;</button>
     </div>
   </nav>
 
@@ -44,11 +74,13 @@
       </div>
     </header>
 
+    <main id="main" tabindex="-1">
+
     <!-- PROFIL -->
     <section id="about">
       <div class="section-header">
         <span class="section-number">01</span>
-        <span class="section-label">Profil</span>
+        <h2 class="section-label">Profil</h2>
         <span class="section-line"></span>
       </div>
       <div class="about-grid reveal">
@@ -82,7 +114,7 @@
     <section id="experience">
       <div class="section-header">
         <span class="section-number">02</span>
-        <span class="section-label">Parcours</span>
+        <h2 class="section-label">Parcours</h2>
         <span class="section-line"></span>
       </div>
       <div class="timeline stagger">
@@ -91,7 +123,7 @@
           <div class="exp-date">2024 - auj.</div>
           <div>
             <div class="exp-company">Algorel &middot; Paris</div>
-            <div class="exp-title">Data Quality Manager</div>
+            <h3 class="exp-title">Data Quality Manager</h3>
             <div class="exp-desc">Pilotage de la qualit&eacute; des donn&eacute;es produit dans un contexte B2B multi-fournisseurs. D&eacute;finition et suivi d&apos;indicateurs cl&eacute;s (exactitude, compl&eacute;tude, fra&icirc;cheur). Cadre de contr&ocirc;le qualit&eacute; ayant r&eacute;duit significativement les anomalies fournisseurs. Projet PIM en collaboration Marketing &amp; IT.</div>
             <div class="exp-tags">
               <span class="tag">Data Governance</span>
@@ -107,7 +139,7 @@
           <div class="exp-date">2023 - 2024</div>
           <div>
             <div class="exp-company">Brico D&eacute;p&ocirc;t (Kingfisher) &middot; Longpont-sur-Orge</div>
-            <div class="exp-title">Gestionnaire de base de donn&eacute;es</div>
+            <h3 class="exp-title">Gestionnaire de base de donn&eacute;es</h3>
             <div class="exp-desc">Garant de la fiabilit&eacute; des donn&eacute;es SIRH sur SAP et ADP. Audits r&eacute;guliers et corrections de donn&eacute;es critiques. Automatisation des contr&ocirc;les r&eacute;currents via VBA et Python. Conception de dashboards RH pour le suivi des effectifs et KPIs.</div>
             <div class="exp-tags">
               <span class="tag">SIRH</span>
@@ -123,7 +155,7 @@
           <div class="exp-date">2022 - 2023</div>
           <div>
             <div class="exp-company">Toshiba Tec &middot; Rueil-Malmaison</div>
-            <div class="exp-title">Charg&eacute; d&apos;analyse et traitement des donn&eacute;es</div>
+            <h3 class="exp-title">Charg&eacute; d&apos;analyse et traitement des donn&eacute;es</h3>
             <div class="exp-desc">Optimisation de la cha&icirc;ne logistique SAV par l&apos;analyse des donn&eacute;es op&eacute;rationnelles. Analyses descriptives et prescriptives (livraisons, stocks, disponibilit&eacute;). Automatisation des reportings en Python. D&eacute;ploiement de rapports dynamiques sous IBM Cognos.</div>
             <div class="exp-tags">
               <span class="tag">Python</span>
@@ -138,7 +170,7 @@
           <div class="exp-date">2020 - 2022</div>
           <div>
             <div class="exp-company">Bonne &Eacute;toile &middot; Paris</div>
-            <div class="exp-title">Analyste de donn&eacute;es - Alternance</div>
+            <h3 class="exp-title">Analyste de donn&eacute;es - Alternance</h3>
             <div class="exp-desc">Conception de tableaux de bord Power BI pour le pilotage des KPIs. Analyses statistiques avanc&eacute;es (survie, mod&eacute;lisation). Accompagnement et formation des &eacute;quipes m&eacute;tiers. Synth&egrave;se et communication des insights aux d&eacute;cideurs.</div>
             <div class="exp-tags">
               <span class="tag">Power BI</span>
@@ -156,13 +188,13 @@
     <section id="skills">
       <div class="section-header">
         <span class="section-number">03</span>
-        <span class="section-label">Stack technique</span>
+        <h2 class="section-label">Stack technique</h2>
         <span class="section-line"></span>
       </div>
       <div class="skills-grid stagger">
 
         <div class="skill-group reveal">
-          <div class="skill-group-title">&#128187; Langages</div>
+          <h3 class="skill-group-title"><span aria-hidden="true">&#128187;</span> Langages</h3>
           <div class="skill-items">
             <span class="skill-item">Python</span>
             <span class="skill-item">SQL</span>
@@ -173,7 +205,7 @@
         </div>
 
         <div class="skill-group reveal">
-          <div class="skill-group-title">&#128202; BI &amp; Visualisation</div>
+          <h3 class="skill-group-title"><span aria-hidden="true">&#128202;</span> BI &amp; Visualisation</h3>
           <div class="skill-items">
             <span class="skill-item">Power BI</span>
             <span class="skill-item">Tableau</span>
@@ -183,7 +215,7 @@
         </div>
 
         <div class="skill-group reveal">
-          <div class="skill-group-title">&#128451; Bases de donn&eacute;es</div>
+          <h3 class="skill-group-title"><span aria-hidden="true">&#128451;</span> Bases de donn&eacute;es</h3>
           <div class="skill-items">
             <span class="skill-item">PostgreSQL</span>
             <span class="skill-item">SQL Server</span>
@@ -192,7 +224,7 @@
         </div>
 
         <div class="skill-group reveal">
-          <div class="skill-group-title">&#128013; Python libs</div>
+          <h3 class="skill-group-title"><span aria-hidden="true">&#128013;</span> Python libs</h3>
           <div class="skill-items">
             <span class="skill-item">Pandas</span>
             <span class="skill-item">NumPy</span>
@@ -204,7 +236,7 @@
         </div>
 
         <div class="skill-group reveal">
-          <div class="skill-group-title">&#127959; Data Management</div>
+          <h3 class="skill-group-title"><span aria-hidden="true">&#127959;</span> Data Management</h3>
           <div class="skill-items">
             <span class="skill-item">Gouvernance</span>
             <span class="skill-item">PIM</span>
@@ -214,7 +246,7 @@
         </div>
 
         <div class="skill-group reveal">
-          <div class="skill-group-title">&#128295; Outils &amp; DevOps</div>
+          <h3 class="skill-group-title"><span aria-hidden="true">&#128295;</span> Outils &amp; DevOps</h3>
           <div class="skill-items">
             <span class="skill-item">Git</span>
             <span class="skill-item">Docker</span>
@@ -230,17 +262,17 @@
     <section id="projets">
       <div class="section-header">
         <span class="section-number">04</span>
-        <span class="section-label">Projets</span>
+        <h2 class="section-label">Projets</h2>
         <span class="section-line"></span>
       </div>
 
       <div class="projects-grid stagger">
 
-        <div class="project-card clickable reveal" data-status="wip" onclick="window.open('https://github.com/rayane-ilo/etl-openfoodfacts','_blank')">
+        <div class="project-card reveal">
           <div class="project-header">
-            <div class="project-icon">&#9881;</div>
+            <div class="project-icon" aria-hidden="true">&#9881;</div>
           </div>
-          <div class="project-title">ETL Open Food Facts &rarr; PostgreSQL</div>
+          <h3 class="project-title"><a href="https://github.com/rayane-ilo/etl-openfoodfacts" target="_blank" rel="noopener">ETL Open Food Facts &rarr; PostgreSQL</a></h3>
           <div class="project-desc">Extraction de produits alimentaires via l&apos;API Open Food Facts, nettoyage et normalisation des donn&eacute;es (Pandas), chargement en base PostgreSQL via SQLAlchemy. Architecture modulaire avec logs structur&eacute;s, gestion d&apos;erreurs, retry automatique et couverture de tests pytest.</div>
           <div class="project-stack">
             <span class="tag">Python</span>
@@ -250,14 +282,14 @@
             <span class="tag">PostgreSQL</span>
             <span class="tag">pytest</span>
           </div>
-          <span class="project-link">&#8599; Voir sur GitHub</span>
+          <span class="project-link" aria-hidden="true">&#8599; Voir sur GitHub</span>
         </div>
 
-        <div class="project-card clickable reveal" data-status="wip" onclick="window.open('https://github.com/rayane-ilo/etl-meteo','_blank')">
+        <div class="project-card reveal">
           <div class="project-header">
-            <div class="project-icon">&#9928;</div>
+            <div class="project-icon" aria-hidden="true">&#9928;</div>
           </div>
-          <div class="project-title">ETL M&eacute;t&eacute;o (Open-Meteo) &rarr; PostgreSQL</div>
+          <h3 class="project-title"><a href="https://github.com/rayane-ilo/etl-meteo" target="_blank" rel="noopener">ETL M&eacute;t&eacute;o (Open-Meteo) &rarr; PostgreSQL</a></h3>
           <div class="project-desc">Collecte de donn&eacute;es m&eacute;t&eacute;orologiques en temps r&eacute;el via l&apos;API Open-Meteo, transformation et enrichissement Pandas, persistance PostgreSQL. Contr&ocirc;le qualit&eacute; des donn&eacute;es, logs structur&eacute;s et tests unitaires pytest.</div>
           <div class="project-stack">
             <span class="tag">Python</span>
@@ -267,14 +299,14 @@
             <span class="tag">PostgreSQL</span>
             <span class="tag">pytest</span>
           </div>
-          <span class="project-link">&#8599; Voir sur GitHub</span>
+          <span class="project-link" aria-hidden="true">&#8599; Voir sur GitHub</span>
         </div>
 
-        <div class="project-card clickable reveal" data-status="wip" onclick="window.open('https://github.com/rayane-ilo/etl-crypto','_blank')">
+        <div class="project-card reveal">
           <div class="project-header">
-            <div class="project-icon">&#8383;</div>
+            <div class="project-icon" aria-hidden="true">&#8383;</div>
           </div>
-          <div class="project-title">ETL Crypto &mdash; CoinGecko API &amp; Analyse</div>
+          <h3 class="project-title"><a href="https://github.com/rayane-ilo/etl-crypto" target="_blank" rel="noopener">ETL Crypto &mdash; CoinGecko API &amp; Analyse</a></h3>
           <div class="project-desc">Extraction des prix et volumes du top 10 des cryptomonnaies via l&apos;API CoinGecko, transformation Pandas et stockage CSV/JSON. Jupyter Notebook d&eacute;di&eacute; &agrave; l&apos;analyse de l&apos;&eacute;volution des cours, visualisations et d&eacute;tection de tendances. Retry logic et tests pytest.</div>
           <div class="project-stack">
             <span class="tag">Python</span>
@@ -284,11 +316,8 @@
             <span class="tag">Matplotlib</span>
             <span class="tag">pytest</span>
           </div>
-          <span class="project-link">&#8599; Voir sur GitHub</span>
+          <span class="project-link" aria-hidden="true">&#8599; Voir sur GitHub</span>
         </div>
-
-
-
 
       </div>
     </section>
@@ -297,7 +326,7 @@
     <section id="formation">
       <div class="section-header">
         <span class="section-number">05</span>
-        <span class="section-label">Formation</span>
+        <h2 class="section-label">Formation</h2>
         <span class="section-line"></span>
       </div>
       <div class="edu-grid stagger">
@@ -306,7 +335,7 @@
           <div class="edu-date">2020 - 2022</div>
           <div>
             <div class="edu-school">CNAM Paris</div>
-            <div class="edu-degree">Master M&eacute;DAS</div>
+            <h3 class="edu-degree">Master M&eacute;DAS</h3>
             <div class="edu-desc">Master M&eacute;ga Donn&eacute;es et Analyse Sociale &middot; En alternance</div>
           </div>
         </div>
@@ -315,7 +344,7 @@
           <div class="edu-date">2019 - 2020</div>
           <div>
             <div class="edu-school">CNAM Paris</div>
-            <div class="edu-degree">Licence Informatique</div>
+            <h3 class="edu-degree">Licence Informatique</h3>
             <div class="edu-desc">Licence g&eacute;n&eacute;rale Informatique &middot; En alternance</div>
           </div>
         </div>
@@ -324,7 +353,7 @@
           <div class="edu-date">2017 - 2019</div>
           <div>
             <div class="edu-school">ENC</div>
-            <div class="edu-degree">BTS SIO - SLAM</div>
+            <h3 class="edu-degree">BTS SIO - SLAM</h3>
             <div class="edu-desc">Services Informatiques aux Organisations &middot; Solutions Logicielles</div>
           </div>
         </div>
@@ -332,13 +361,15 @@
       </div>
     </section>
 
+    </main>
+
     <footer>
       <span class="footer-copy">Rayane EL JOUNAID <span class="footer-dot">&middot;</span> Paris</span>
-      <span class="footer-copy" style="font-size:11px;">2026</span>
+      <span class="footer-copy footer-year" id="year">2026</span>
     </footer>
 
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

@@ -14,7 +14,9 @@ Portfolio personnel développé en HTML/CSS/JS vanilla, sans framework.
 cv/
 ├── index.html      # Page principale
 ├── styles.css      # Styles
-└── script.js       # Interactions (scroll, thème, animations)
+├── script.js       # Interactions (scroll, thème, animations)
+├── favicon.svg     # Icône de l'onglet
+└── preview.png     # Image d'aperçu pour le partage
 ```
 
 ## Sections
@@ -35,5 +37,10 @@ cv/
 
 ## Lancer en local
 
-Aucune dépendance, aucun build requis.
+Aucune dépendance, aucun build requis : ouvrir `index.html` dans un navigateur, ou lancer un serveur local :
 
+```bash
+python3 -m http.server
+```
+
+Puis ouvrir <http://localhost:8000>.
